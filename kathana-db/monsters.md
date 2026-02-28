@@ -1,0 +1,6 @@
+---
+icon: hydra
+---
+
+# Monster Database
+

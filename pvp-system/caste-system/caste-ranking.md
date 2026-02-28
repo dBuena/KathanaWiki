@@ -1,0 +1,8 @@
+---
+description: Caste System is how you are ranked in Kruma using your Master points.
+icon: chart-mixed-up-circle-currency
+---
+
+# Caste Ranking
+
+<table><thead><tr><th>Rank</th><th width="188">Master Points Required</th><th>Available Spots</th><th>God Skill Points </th></tr></thead><tbody><tr><td>Sudra 3</td><td>0 – 1,000</td><td>Unlimited</td><td>0</td></tr><tr><td>Sudra 2</td><td>1,001 – 2,000</td><td>Unlimited</td><td>0</td></tr><tr><td>Sudra 1</td><td>2,001 – 4,000</td><td>Unlimited</td><td>0</td></tr><tr><td>Vaishya 3</td><td>4,001 – 6,000</td><td>Unlimited</td><td>0</td></tr><tr><td>Vaishya 2</td><td>6,001 – 8,000</td><td>Unlimited</td><td>0</td></tr><tr><td>Vaishya 1</td><td>8,001 – 10,000</td><td>Unlimited</td><td>0</td></tr><tr><td>Ksatriya 3</td><td>10,001 – 20,000</td><td>Unlimited</td><td>1</td></tr><tr><td>Ksatriya 2</td><td>21,000 – 40,000</td><td>Unlimited</td><td>2</td></tr><tr><td>Ksatriya 1</td><td>40,001 – 60,000</td><td>Unlimited</td><td>3</td></tr><tr><td>Braman 3</td><td>60,001 – 80,000</td><td>25</td><td>4</td></tr><tr><td>Braman 2</td><td>80,001 – 100,000</td><td>25</td><td>5</td></tr><tr><td>Braman 1</td><td>100,001 – 150,000</td><td>20</td><td>6</td></tr><tr><td>Avatara 3</td><td>150,001 – 180,000</td><td>10</td><td>7</td></tr><tr><td>Avatara 2</td><td>180,001 – 220,000</td><td>10</td><td>8</td></tr><tr><td>Avatara 1</td><td>220,001 – 260,000</td><td>5</td><td>9</td></tr><tr><td>Mijung 3</td><td>260,001 – 300,000</td><td>2</td><td>10</td></tr><tr><td>Mijung 2</td><td>300,001 – 340,000</td><td>2</td><td>11</td></tr><tr><td>Mijung 1</td><td>340,001+</td><td>1</td><td>12</td></tr></tbody></table>
